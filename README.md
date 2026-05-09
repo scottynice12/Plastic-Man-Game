@@ -1,5 +1,27 @@
 🧬 Plastic Man: Pixel Brawler – Terminal Edition
 A retro‑inspired, turn‑based fighting game built in pure Python (no external libraries). Choose your fighter, stretch across the screen, and battle an AI opponent – all in your terminal.
+💻 Running from the terminal (step‑by‑step)
+Open a terminal
+
+Windows: Press Win + R, type cmd, press Enter
+
+Mac: Press Cmd + Space, type Terminal, press Enter
+
+Linux: Press Ctrl + Alt + T
+
+Navigate to the game folder
+
+bash
+cd path/to/plastic-man-brawler
+(Replace path/to/plastic-man-brawler with the actual folder where you saved the game)
+
+Run the game
+
+bash
+python plastic_man_terminal.py
+⚠️ If you get python: command not found, try python3 instead.
+
+
 
 https://via.placeholder.com/800x400?text=ASCII+Fighting+Action
 
